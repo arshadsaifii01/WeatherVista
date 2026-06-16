@@ -61,7 +61,7 @@ weather-app/
 ### 1. Clone Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/arshadsaifii01/WeatherVista
 cd weather-app
 ```
 
@@ -95,7 +95,7 @@ pip install -r requirements.txt
 
 ### 4. Create `config.py`
 
-Inside the project root folder create:
+Inside the project root folder, create:
 
 ```python
 API_KEY = "YOUR_WEATHER_API_KEY"
